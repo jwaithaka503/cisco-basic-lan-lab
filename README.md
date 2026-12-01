@@ -34,7 +34,7 @@ All three computers are connected to the switch and belong to the same IP subnet
 
 Insert a screenshot of the network topology here.
 
-![Network Topology](screenshots/network-topology.png)
+![Network Topology](network-topology%20(2).png)
 
 ## IP Addressing Scheme
 
